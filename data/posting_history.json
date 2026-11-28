@@ -178,6 +178,14 @@
       "published_at": "2026-11-28T03:42:16.959570+00:00",
       "status": "published",
       "video_id": "00e5cdf867b7710a16b0115c64653a024aa2dfe5df33d2cb69451141c9a61274"
+    },
+    "2026-11-26-slot-1": {
+      "claimed_at": "2026-11-28T22:00:58.036634+00:00",
+      "filename": "Furka.mp4",
+      "post_id": "834565059767304192",
+      "published_at": "2026-11-28T22:01:02.934610+00:00",
+      "status": "published",
+      "video_id": "cf25357fafd130216c1c20d451660bde1f22c378b8166d9c63208e3fcf42193a"
     }
   },
   "system": {
@@ -563,6 +571,26 @@
       "scheduled_slot": "2026-11-22-slot-2",
       "status": "completed",
       "video_id": "bea2505887ff922b24a757eac27ac59c1be6b8e4ca17bb025d473f41eb4dac6a"
+    },
+    "cf25357fafd130216c1c20d451660bde1f22c378b8166d9c63208e3fcf42193a": {
+      "attempts": 1,
+      "caption": "A sun-drenched pathway winds along a stunning lake, framed by lush green trees, sculpted hedges, and vibrant pink flowers. The gentle ripple of the water and the canopy overhead create a tranquil atmosphere perfect for a quiet afternoon stroll. #lakeview #gardenwalk #summerday #scenic #nature",
+      "caption_generation_succeeded": true,
+      "filename": "Furka.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-11-28T22:00:58.036634+00:00",
+      "last_error": null,
+      "post_id": "834565059767304192",
+      "published_at": "2026-11-28T22:01:02.934610+00:00",
+      "scheduled_at": "2026-11-26T11:00:00-05:00",
+      "scheduled_slot": "2026-11-26-slot-1",
+      "status": "completed",
+      "video_id": "cf25357fafd130216c1c20d451660bde1f22c378b8166d9c63208e3fcf42193a"
     },
     "cf8dc532f6b0f79c5636427ff0a23d6f87c2c62ed4aeaeee0a370cd9ea374d19": {
       "attempts": 1,
