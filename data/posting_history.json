@@ -186,6 +186,14 @@
       "published_at": "2026-11-28T22:01:02.934610+00:00",
       "status": "published",
       "video_id": "cf25357fafd130216c1c20d451660bde1f22c378b8166d9c63208e3fcf42193a"
+    },
+    "2026-11-26-slot-2": {
+      "claimed_at": "2026-11-29T21:52:30.759626+00:00",
+      "filename": "Geneva.mp4",
+      "post_id": "834655124856160256",
+      "published_at": "2026-11-29T21:52:35.690467+00:00",
+      "status": "published",
+      "video_id": "439e6539ccda3667763cad4181d6603ee0230c72f6ca5dcc5a761140ef6a7cd2"
     }
   },
   "system": {
@@ -291,6 +299,26 @@
       "scheduled_slot": "2026-11-20-slot-2",
       "status": "completed",
       "video_id": "3ca1354ac953bd1ca6a0a83c78029d385952143afccd5fc1376f52fa896183a1"
+    },
+    "439e6539ccda3667763cad4181d6603ee0230c72f6ca5dcc5a761140ef6a7cd2": {
+      "attempts": 1,
+      "caption": "Golden morning light spilling through dramatic mountain peaks and lighting up a vibrant alpine meadow filled with wildflowers. #mountains #nature #landscape #sunrise #wildflowers",
+      "caption_generation_succeeded": true,
+      "filename": "Geneva.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-11-29T21:52:30.759626+00:00",
+      "last_error": null,
+      "post_id": "834655124856160256",
+      "published_at": "2026-11-29T21:52:35.690467+00:00",
+      "scheduled_at": "2026-11-26T15:30:00-05:00",
+      "scheduled_slot": "2026-11-26-slot-2",
+      "status": "completed",
+      "video_id": "439e6539ccda3667763cad4181d6603ee0230c72f6ca5dcc5a761140ef6a7cd2"
     },
     "4afe8212d3bd21d6af652f55a21152b8da6cb0a423467a36351541d3d874b177": {
       "attempts": 1,
