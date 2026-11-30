@@ -194,6 +194,14 @@
       "published_at": "2026-11-29T21:52:35.690467+00:00",
       "status": "published",
       "video_id": "439e6539ccda3667763cad4181d6603ee0230c72f6ca5dcc5a761140ef6a7cd2"
+    },
+    "2026-11-27-slot-1": {
+      "claimed_at": "2026-11-30T02:48:50.199127+00:00",
+      "filename": "Gimmelwald.mp4",
+      "post_id": "834673768334082048",
+      "published_at": "2026-11-30T02:48:55.474365+00:00",
+      "status": "published",
+      "video_id": "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a"
     }
   },
   "system": {
@@ -519,6 +527,26 @@
       "scheduled_slot": "2026-11-24-slot-1",
       "status": "completed",
       "video_id": "a29d51ecef71e91c4681ff5f6c7a870f5b81f052f323d72e8364dd6efd4579a5"
+    },
+    "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a": {
+      "attempts": 1,
+      "caption": "cruising down a winding mountain road with the most breathtaking view of rolling green hills, scattered alpine cabins, and distant peaks under a clear blue sky. there is something so peaceful about drives like this. #mountains #roadtrip #nature #alpine #scenery",
+      "caption_generation_succeeded": true,
+      "filename": "Gimmelwald.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-11-30T02:48:50.199127+00:00",
+      "last_error": null,
+      "post_id": "834673768334082048",
+      "published_at": "2026-11-30T02:48:55.474365+00:00",
+      "scheduled_at": "2026-11-27T08:30:00-05:00",
+      "scheduled_slot": "2026-11-27-slot-1",
+      "status": "completed",
+      "video_id": "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a"
     },
     "a9e45e6bb9c871b38efab835f20607bbf93acb355e7c0d8c2abcbd669c81006a": {
       "attempts": 1,
