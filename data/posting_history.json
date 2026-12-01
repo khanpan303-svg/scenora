@@ -202,6 +202,14 @@
       "published_at": "2026-11-30T02:48:55.474365+00:00",
       "status": "published",
       "video_id": "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a"
+    },
+    "2026-11-27-slot-2": {
+      "claimed_at": "2026-12-01T07:12:28.135284+00:00",
+      "filename": "GlacierExpress.mp4",
+      "post_id": "834780952938020864",
+      "published_at": "2026-12-01T07:12:34.698256+00:00",
+      "status": "published",
+      "video_id": "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6"
     }
   },
   "system": {
@@ -247,6 +255,26 @@
       "scheduled_slot": "2026-11-23-slot-2",
       "status": "completed",
       "video_id": "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd"
+    },
+    "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6": {
+      "attempts": 1,
+      "caption": "Wandering through alpine villages where every turn reveals postcard-worthy views, from crystal-clear lakes to dramatic waterfalls tumbling down towering snow-dusted cliffs. #switzerland #alps #nature #travel #mountains",
+      "caption_generation_succeeded": true,
+      "filename": "GlacierExpress.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-01T07:12:28.135284+00:00",
+      "last_error": null,
+      "post_id": "834780952938020864",
+      "published_at": "2026-12-01T07:12:34.698256+00:00",
+      "scheduled_at": "2026-11-27T17:00:00-05:00",
+      "scheduled_slot": "2026-11-27-slot-2",
+      "status": "completed",
+      "video_id": "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6"
     },
     "3773502044d972dffbd2194ce7df9c1e761d71da12c504463ab8590d0e21b346": {
       "attempts": 1,
