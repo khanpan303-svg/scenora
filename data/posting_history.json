@@ -210,6 +210,14 @@
       "published_at": "2026-12-01T07:12:34.698256+00:00",
       "status": "published",
       "video_id": "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6"
+    },
+    "2026-11-28-slot-1": {
+      "claimed_at": "2026-12-02T12:02:24.473935+00:00",
+      "filename": "GoldenPass.mp4",
+      "post_id": "834889791900450816",
+      "published_at": "2026-12-02T12:02:31.639187+00:00",
+      "status": "published",
+      "video_id": "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e"
     }
   },
   "system": {
@@ -715,6 +723,26 @@
       "scheduled_slot": "2026-11-25-slot-1",
       "status": "completed",
       "video_id": "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048"
+    },
+    "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e": {
+      "attempts": 1,
+      "caption": "Wandering through this dreamy alpine village where every turn looks straight out of a storybook. Who wouldn't want to wake up to these mountain views? #alpinevillage #mountainview #traveldiaries #scenic #wanderlust",
+      "caption_generation_succeeded": true,
+      "filename": "GoldenPass.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-02T12:02:24.473935+00:00",
+      "last_error": null,
+      "post_id": "834889791900450816",
+      "published_at": "2026-12-02T12:02:31.639187+00:00",
+      "scheduled_at": "2026-11-28T10:00:00-05:00",
+      "scheduled_slot": "2026-11-28-slot-1",
+      "status": "completed",
+      "video_id": "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e"
     },
     "ffa3bd51b4c84b4bd34ea72c98d7ff4a238a974702c1239090851a3f7a139825": {
       "attempts": 1,
