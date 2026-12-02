@@ -218,6 +218,14 @@
       "published_at": "2026-12-02T12:02:31.639187+00:00",
       "status": "published",
       "video_id": "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e"
+    },
+    "2026-11-28-slot-2": {
+      "claimed_at": "2026-12-02T15:45:10.691934+00:00",
+      "filename": "GornerGrat.mp4",
+      "post_id": "834903805300736000",
+      "published_at": "2026-12-02T15:45:16.824415+00:00",
+      "status": "published",
+      "video_id": "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc"
     }
   },
   "system": {
@@ -403,6 +411,26 @@
       "scheduled_slot": "2026-11-16-slot-1",
       "status": "completed",
       "video_id": "5269de8957b852d24286830ab66f51dcade840e8491e374d89fa2d938bed99af"
+    },
+    "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc": {
+      "attempts": 1,
+      "caption": "There is something completely hypnotic about watching a train roll past crystal-clear alpine waters and towering waterfalls nestled in the greenest valleys you've ever seen. #nature #travel #mountains #waterfall #landscape",
+      "caption_generation_succeeded": true,
+      "filename": "GornerGrat.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-02T15:45:10.691934+00:00",
+      "last_error": null,
+      "post_id": "834903805300736000",
+      "published_at": "2026-12-02T15:45:16.824415+00:00",
+      "scheduled_at": "2026-11-28T19:00:00-05:00",
+      "scheduled_slot": "2026-11-28-slot-2",
+      "status": "completed",
+      "video_id": "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc"
     },
     "6231431d3e20378752991da302d6ee132f007786dc5714427cbf639de29ea56f": {
       "attempts": 1,
