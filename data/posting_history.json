@@ -226,6 +226,14 @@
       "published_at": "2026-12-02T15:45:16.824415+00:00",
       "status": "published",
       "video_id": "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc"
+    },
+    "2026-11-29-slot-1": {
+      "claimed_at": "2026-12-03T15:36:46.579669+00:00",
+      "filename": "GottardPass.mp4",
+      "post_id": "834993884923838464",
+      "published_at": "2026-12-03T15:37:02.451196+00:00",
+      "status": "published",
+      "video_id": "274f60b6398feb2bf0e4ac06a146aff2b1be64e82b5d277aa45531c361dbfb3b"
     }
   },
   "system": {
@@ -271,6 +279,26 @@
       "scheduled_slot": "2026-11-23-slot-2",
       "status": "completed",
       "video_id": "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd"
+    },
+    "274f60b6398feb2bf0e4ac06a146aff2b1be64e82b5d277aa45531c361dbfb3b": {
+      "attempts": 1,
+      "caption": "Lost in this quiet alpine morning where the green meadows meet the snow-capped peaks. There is something truly magical about watching the light shift across the valley, illuminating the winding paths and tiny chalet nestled against the forest. #alps #mountainview #nature #landscape #switzerland",
+      "caption_generation_succeeded": true,
+      "filename": "GottardPass.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-03T15:36:46.579669+00:00",
+      "last_error": null,
+      "post_id": "834993884923838464",
+      "published_at": "2026-12-03T15:37:02.451196+00:00",
+      "scheduled_at": "2026-11-29T09:30:00-05:00",
+      "scheduled_slot": "2026-11-29-slot-1",
+      "status": "completed",
+      "video_id": "274f60b6398feb2bf0e4ac06a146aff2b1be64e82b5d277aa45531c361dbfb3b"
     },
     "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6": {
       "attempts": 1,
