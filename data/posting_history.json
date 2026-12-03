@@ -234,6 +234,14 @@
       "published_at": "2026-12-03T15:37:02.451196+00:00",
       "status": "published",
       "video_id": "274f60b6398feb2bf0e4ac06a146aff2b1be64e82b5d277aa45531c361dbfb3b"
+    },
+    "2026-11-29-slot-2": {
+      "claimed_at": "2026-12-03T22:16:00.624864+00:00",
+      "filename": "Grimsel.mp4",
+      "post_id": "835018992080093184",
+      "published_at": "2026-12-03T22:16:06.527632+00:00",
+      "status": "published",
+      "video_id": "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe"
     }
   },
   "system": {
@@ -459,6 +467,26 @@
       "scheduled_slot": "2026-11-28-slot-2",
       "status": "completed",
       "video_id": "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc"
+    },
+    "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe": {
+      "attempts": 1,
+      "caption": "Golden autumn light slowly creeping down the jagged alpine peaks, illuminating a crisp green valley below. #alps #mountainview #autumn #nature #switzerland",
+      "caption_generation_succeeded": true,
+      "filename": "Grimsel.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-03T22:16:00.624864+00:00",
+      "last_error": null,
+      "post_id": "835018992080093184",
+      "published_at": "2026-12-03T22:16:06.527632+00:00",
+      "scheduled_at": "2026-11-29T16:30:00-05:00",
+      "scheduled_slot": "2026-11-29-slot-2",
+      "status": "completed",
+      "video_id": "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe"
     },
     "6231431d3e20378752991da302d6ee132f007786dc5714427cbf639de29ea56f": {
       "attempts": 1,
