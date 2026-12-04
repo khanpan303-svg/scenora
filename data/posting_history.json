@@ -250,6 +250,14 @@
       "published_at": "2026-12-04T08:51:34.599768+00:00",
       "status": "published",
       "video_id": "6b6bbf2971fc610f2794295281144bc49239db1e7c4906e7a1c1dfedbe7c4e22"
+    },
+    "2026-11-30-slot-2": {
+      "claimed_at": "2026-12-04T10:25:08.881043+00:00",
+      "filename": "Gruyeres.mp4",
+      "post_id": "835064894152998912",
+      "published_at": "2026-12-04T10:25:42.161989+00:00",
+      "status": "published",
+      "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
     }
   },
   "system": {
@@ -435,6 +443,26 @@
       "scheduled_slot": "2026-11-21-slot-1",
       "status": "completed",
       "video_id": "4afe8212d3bd21d6af652f55a21152b8da6cb0a423467a36351541d3d874b177"
+    },
+    "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e": {
+      "attempts": 1,
+      "caption": "cruising down this breathtaking mountain pass where towering cliffs meet endless green valleys. there is something so surreal about driving past these tiny alpine houses carved into the landscape. #roadtrip #mountains #alps #travel #nature",
+      "caption_generation_succeeded": true,
+      "filename": "Gruyeres.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-04T10:25:08.881043+00:00",
+      "last_error": null,
+      "post_id": "835064894152998912",
+      "published_at": "2026-12-04T10:25:42.161989+00:00",
+      "scheduled_at": "2026-11-30T19:30:00-05:00",
+      "scheduled_slot": "2026-11-30-slot-2",
+      "status": "completed",
+      "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
     },
     "5269de8957b852d24286830ab66f51dcade840e8491e374d89fa2d938bed99af": {
       "attempts": 1,
