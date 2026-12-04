@@ -242,6 +242,14 @@
       "published_at": "2026-12-03T22:16:06.527632+00:00",
       "status": "published",
       "video_id": "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe"
+    },
+    "2026-11-30-slot-1": {
+      "claimed_at": "2026-12-04T08:51:28.771122+00:00",
+      "filename": "Grindelwald.mp4",
+      "post_id": "835058972301115392",
+      "published_at": "2026-12-04T08:51:34.599768+00:00",
+      "status": "published",
+      "video_id": "6b6bbf2971fc610f2794295281144bc49239db1e7c4906e7a1c1dfedbe7c4e22"
     }
   },
   "system": {
@@ -547,6 +555,26 @@
       "scheduled_slot": "2026-11-18-slot-2",
       "status": "completed",
       "video_id": "66399aa17050a821bb4997e18a3bfd071af460600796f3d26c0af4c1724a5d9e"
+    },
+    "6b6bbf2971fc610f2794295281144bc49239db1e7c4906e7a1c1dfedbe7c4e22": {
+      "attempts": 1,
+      "caption": "Nothing quite like the sound of rushing mountain water and cows grazing in the valley. If you need me, I'll be right here in this alpine paradise. #nature #mountains #waterfall #countryside #scenery",
+      "caption_generation_succeeded": true,
+      "filename": "Grindelwald.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-04T08:51:28.771122+00:00",
+      "last_error": null,
+      "post_id": "835058972301115392",
+      "published_at": "2026-12-04T08:51:34.599768+00:00",
+      "scheduled_at": "2026-11-30T11:30:00-05:00",
+      "scheduled_slot": "2026-11-30-slot-1",
+      "status": "completed",
+      "video_id": "6b6bbf2971fc610f2794295281144bc49239db1e7c4906e7a1c1dfedbe7c4e22"
     },
     "7ca9566a9784c36a6790ea023525796d38c1298b3ff34dbb36c20bb9937896c2": {
       "attempts": 1,
