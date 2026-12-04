@@ -258,6 +258,14 @@
       "published_at": "2026-12-04T10:25:42.161989+00:00",
       "status": "published",
       "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
+    },
+    "2026-12-01-slot-1": {
+      "claimed_at": "2026-12-04T21:35:26.524810+00:00",
+      "filename": "Gstaad.mp4",
+      "post_id": "835107048036401152",
+      "published_at": "2026-12-04T21:35:43.254236+00:00",
+      "status": "published",
+      "video_id": "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1"
     }
   },
   "system": {
@@ -883,6 +891,26 @@
       "scheduled_slot": "2026-11-28-slot-1",
       "status": "completed",
       "video_id": "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e"
+    },
+    "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1": {
+      "attempts": 1,
+      "caption": "A scenic journey past alpine peaks, tranquil turquoise lakes, and historic castles, viewed from the luxurious interior of a vintage train car. #trainjourney #alps #travel #scenic #vintage",
+      "caption_generation_succeeded": true,
+      "filename": "Gstaad.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-04T21:35:26.524810+00:00",
+      "last_error": null,
+      "post_id": "835107048036401152",
+      "published_at": "2026-12-04T21:35:43.254236+00:00",
+      "scheduled_at": "2026-12-01T09:00:00-05:00",
+      "scheduled_slot": "2026-12-01-slot-1",
+      "status": "completed",
+      "video_id": "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1"
     },
     "ffa3bd51b4c84b4bd34ea72c98d7ff4a238a974702c1239090851a3f7a139825": {
       "attempts": 1,
