@@ -266,6 +266,14 @@
       "published_at": "2026-12-04T21:35:43.254236+00:00",
       "status": "published",
       "video_id": "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1"
+    },
+    "2026-12-01-slot-2": {
+      "claimed_at": "2026-12-05T03:19:48.888893+00:00",
+      "filename": "Guarda.mp4",
+      "post_id": "835128711217020928",
+      "published_at": "2026-12-05T03:20:02.823022+00:00",
+      "status": "published",
+      "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
     }
   },
   "system": {
@@ -291,6 +299,26 @@
       "scheduled_slot": "2026-11-25-slot-2",
       "status": "completed",
       "video_id": "00e5cdf867b7710a16b0115c64653a024aa2dfe5df33d2cb69451141c9a61274"
+    },
+    "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948": {
+      "attempts": 1,
+      "caption": "Wandering down a quiet paved path surrounded by rolling green hills, traditional alpine houses, and a towering mountain peak under a bright blue sky. #alps #mountainview #countryside #hiking #nature",
+      "caption_generation_succeeded": true,
+      "filename": "Guarda.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-05T03:19:48.888893+00:00",
+      "last_error": null,
+      "post_id": "835128711217020928",
+      "published_at": "2026-12-05T03:20:02.823022+00:00",
+      "scheduled_at": "2026-12-01T14:30:00-05:00",
+      "scheduled_slot": "2026-12-01-slot-2",
+      "status": "completed",
+      "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
     },
     "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd": {
       "attempts": 1,
