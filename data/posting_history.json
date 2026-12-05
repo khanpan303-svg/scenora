@@ -274,6 +274,14 @@
       "published_at": "2026-12-05T03:20:02.823022+00:00",
       "status": "published",
       "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
+    },
+    "2026-12-02-slot-1": {
+      "claimed_at": "2026-12-05T22:09:11.776570+00:00",
+      "filename": "IlanzSurselva.mp4",
+      "post_id": "835199758463287296",
+      "published_at": "2026-12-05T22:09:18.781813+00:00",
+      "status": "published",
+      "video_id": "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3"
     }
   },
   "system": {
@@ -699,6 +707,26 @@
       "scheduled_slot": "2026-11-17-slot-2",
       "status": "completed",
       "video_id": "87b694a83e3b209a1a7953cbdc0199cbdde35c6ea0760cf88234d7f98cd04673"
+    },
+    "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3": {
+      "attempts": 1,
+      "caption": "Waking up to this impossibly green alpine valley framed by towering green slopes under a clear blue sky. It feels like stepping straight into a painting. #alps #mountains #nature #landscape #switzerland",
+      "caption_generation_succeeded": true,
+      "filename": "IlanzSurselva.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-05T22:09:11.776570+00:00",
+      "last_error": null,
+      "post_id": "835199758463287296",
+      "published_at": "2026-12-05T22:09:18.781813+00:00",
+      "scheduled_at": "2026-12-02T08:00:00-05:00",
+      "scheduled_slot": "2026-12-02-slot-1",
+      "status": "completed",
+      "video_id": "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3"
     },
     "9f57895bcf2049f83c1f0adc7e0cbcd8f269ba96a84cd67179443a9dd890e753": {
       "attempts": 1,
