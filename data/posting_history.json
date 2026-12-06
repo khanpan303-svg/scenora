@@ -290,6 +290,14 @@
       "published_at": "2026-12-06T04:32:34.726327+00:00",
       "status": "published",
       "video_id": "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968"
+    },
+    "2026-12-03-slot-1": {
+      "claimed_at": "2026-12-06T21:59:36.635734+00:00",
+      "filename": "JulierPass.mp4",
+      "post_id": "835289751300030464",
+      "published_at": "2026-12-06T21:59:42.649654+00:00",
+      "status": "published",
+      "video_id": "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1"
     }
   },
   "system": {
@@ -355,6 +363,26 @@
       "scheduled_slot": "2026-11-23-slot-2",
       "status": "completed",
       "video_id": "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd"
+    },
+    "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1": {
+      "attempts": 1,
+      "caption": "Wandering through misty alpine valleys and postcard-worthy lakeside castles feels like stepping straight into a storybook adventure. #travel #nature #europe #castle #mountains",
+      "caption_generation_succeeded": true,
+      "filename": "JulierPass.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-06T21:59:36.635734+00:00",
+      "last_error": null,
+      "post_id": "835289751300030464",
+      "published_at": "2026-12-06T21:59:42.649654+00:00",
+      "scheduled_at": "2026-12-03T11:00:00-05:00",
+      "scheduled_slot": "2026-12-03-slot-1",
+      "status": "completed",
+      "video_id": "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1"
     },
     "274f60b6398feb2bf0e4ac06a146aff2b1be64e82b5d277aa45531c361dbfb3b": {
       "attempts": 1,
