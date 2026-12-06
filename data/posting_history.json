@@ -282,6 +282,14 @@
       "published_at": "2026-12-05T22:09:18.781813+00:00",
       "status": "published",
       "video_id": "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3"
+    },
+    "2026-12-02-slot-2": {
+      "claimed_at": "2026-12-06T04:32:30.204109+00:00",
+      "filename": "Interlaken.mp4",
+      "post_id": "835223871488704513",
+      "published_at": "2026-12-06T04:32:34.726327+00:00",
+      "status": "published",
+      "video_id": "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968"
     }
   },
   "system": {
@@ -907,6 +915,26 @@
       "scheduled_slot": "2026-11-16-slot-2",
       "status": "completed",
       "video_id": "cf8dc532f6b0f79c5636427ff0a23d6f87c2c62ed4aeaeee0a370cd9ea374d19"
+    },
+    "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968": {
+      "attempts": 1,
+      "caption": "Misty morning winds weaving through the emerald valley, where wooden fences guide a quiet rainy road past alpine cabins and rolling hills. #nature #mountains #landscape #fog #countryside",
+      "caption_generation_succeeded": true,
+      "filename": "Interlaken.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-06T04:32:30.204109+00:00",
+      "last_error": null,
+      "post_id": "835223871488704513",
+      "published_at": "2026-12-06T04:32:34.726327+00:00",
+      "scheduled_at": "2026-12-02T18:30:00-05:00",
+      "scheduled_slot": "2026-12-02-slot-2",
+      "status": "completed",
+      "video_id": "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968"
     },
     "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048": {
       "attempts": 1,
