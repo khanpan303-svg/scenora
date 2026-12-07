@@ -298,6 +298,14 @@
       "published_at": "2026-12-06T21:59:42.649654+00:00",
       "status": "published",
       "video_id": "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1"
+    },
+    "2026-12-03-slot-2": {
+      "claimed_at": "2026-12-07T02:43:47.047220+00:00",
+      "filename": "Jungfraujoch.mp4",
+      "post_id": "835307626506092544",
+      "published_at": "2026-12-07T02:43:49.737191+00:00",
+      "status": "published",
+      "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
     }
   },
   "system": {
@@ -803,6 +811,26 @@
       "scheduled_slot": "2026-11-24-slot-1",
       "status": "completed",
       "video_id": "a29d51ecef71e91c4681ff5f6c7a870f5b81f052f323d72e8364dd6efd4579a5"
+    },
+    "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9": {
+      "attempts": 1,
+      "caption": "Lost in the magic of wandering through towering mountain peaks, rushing turquoise rivers, and sleepy green valleys where cows graze peacefully by the water. #mountains #nature #landscape #travel #river",
+      "caption_generation_succeeded": true,
+      "filename": "Jungfraujoch.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-07T02:43:47.047220+00:00",
+      "last_error": null,
+      "post_id": "835307626506092544",
+      "published_at": "2026-12-07T02:43:49.737191+00:00",
+      "scheduled_at": "2026-12-03T15:30:00-05:00",
+      "scheduled_slot": "2026-12-03-slot-2",
+      "status": "completed",
+      "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
     },
     "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a": {
       "attempts": 1,
