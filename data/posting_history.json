@@ -314,6 +314,14 @@
       "published_at": "2026-12-08T05:20:53.698382+00:00",
       "status": "published",
       "video_id": "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c"
+    },
+    "2026-12-04-slot-2": {
+      "claimed_at": "2026-12-08T11:10:49.989766+00:00",
+      "filename": "Klausen.mp4",
+      "post_id": "835430156106678272",
+      "published_at": "2026-12-08T11:11:23.152834+00:00",
+      "status": "published",
+      "video_id": "56174e4cd0beb1234e5cb04a675b9d52706af6e6bec105e8f042a413f2315cc2"
     }
   },
   "system": {
@@ -619,6 +627,26 @@
       "scheduled_slot": "2026-11-28-slot-2",
       "status": "completed",
       "video_id": "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc"
+    },
+    "56174e4cd0beb1234e5cb04a675b9d52706af6e6bec105e8f042a413f2315cc2": {
+      "attempts": 1,
+      "caption": "Flying fast over a dramatic cliff edge, tracing the powerful flow of a roaring waterfall as it plunges down toward a serene valley lake cradled by towering green mountains. #waterfall #landscape #nature #drone #mountains",
+      "caption_generation_succeeded": true,
+      "filename": "Klausen.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-08T11:10:49.989766+00:00",
+      "last_error": null,
+      "post_id": "835430156106678272",
+      "published_at": "2026-12-08T11:11:23.152834+00:00",
+      "scheduled_at": "2026-12-04T17:00:00-05:00",
+      "scheduled_slot": "2026-12-04-slot-2",
+      "status": "completed",
+      "video_id": "56174e4cd0beb1234e5cb04a675b9d52706af6e6bec105e8f042a413f2315cc2"
     },
     "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe": {
       "attempts": 1,
