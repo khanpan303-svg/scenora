@@ -306,6 +306,14 @@
       "published_at": "2026-12-07T02:43:49.737191+00:00",
       "status": "published",
       "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
+    },
+    "2026-12-04-slot-1": {
+      "claimed_at": "2026-12-08T05:20:48.400500+00:00",
+      "filename": "Kandersteg.mp4",
+      "post_id": "835408105209724928",
+      "published_at": "2026-12-08T05:20:53.698382+00:00",
+      "status": "published",
+      "video_id": "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c"
     }
   },
   "system": {
@@ -531,6 +539,26 @@
       "scheduled_slot": "2026-11-21-slot-1",
       "status": "completed",
       "video_id": "4afe8212d3bd21d6af652f55a21152b8da6cb0a423467a36351541d3d874b177"
+    },
+    "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c": {
+      "attempts": 1,
+      "caption": "Following a dusty alpine trail past a weathered wooden bench, the landscape opens up to reveal a stunning turquoise mountain lake nestled beneath dramatic snowy peaks and steep cliffs. #mountains #alps #nature #hiking #landscape",
+      "caption_generation_succeeded": true,
+      "filename": "Kandersteg.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-08T05:20:48.400500+00:00",
+      "last_error": null,
+      "post_id": "835408105209724928",
+      "published_at": "2026-12-08T05:20:53.698382+00:00",
+      "scheduled_at": "2026-12-04T08:30:00-05:00",
+      "scheduled_slot": "2026-12-04-slot-1",
+      "status": "completed",
+      "video_id": "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c"
     },
     "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e": {
       "attempts": 1,
