@@ -322,6 +322,14 @@
       "published_at": "2026-12-08T11:11:23.152834+00:00",
       "status": "published",
       "video_id": "56174e4cd0beb1234e5cb04a675b9d52706af6e6bec105e8f042a413f2315cc2"
+    },
+    "2026-12-05-slot-1": {
+      "claimed_at": "2026-12-09T00:25:04.374134+00:00",
+      "filename": "Klosters.mp4",
+      "post_id": "835480095910248448",
+      "published_at": "2026-12-09T00:25:09.368773+00:00",
+      "status": "published",
+      "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
     }
   },
   "system": {
@@ -1047,6 +1055,26 @@
       "scheduled_slot": "2026-12-02-slot-2",
       "status": "completed",
       "video_id": "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968"
+    },
+    "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3": {
+      "attempts": 1,
+      "caption": "Wandering down a quiet path overlooking an alpine village nestled beneath towering cliffs and a roaring waterfall. Every direction you look feels like a postcard come to life. #switzerland #lauterbrunnen #mountains #nature #travel",
+      "caption_generation_succeeded": true,
+      "filename": "Klosters.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-09T00:25:04.374134+00:00",
+      "last_error": null,
+      "post_id": "835480095910248448",
+      "published_at": "2026-12-09T00:25:09.368773+00:00",
+      "scheduled_at": "2026-12-05T10:00:00-05:00",
+      "scheduled_slot": "2026-12-05-slot-1",
+      "status": "completed",
+      "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
     },
     "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048": {
       "attempts": 1,
