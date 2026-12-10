@@ -346,6 +346,14 @@
       "published_at": "2026-12-10T03:55:29.024284+00:00",
       "status": "published",
       "video_id": "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3"
+    },
+    "2026-12-06-slot-2": {
+      "claimed_at": "2026-12-10T11:30:19.700201+00:00",
+      "filename": "LakeGeneva.mp4",
+      "post_id": "835612546528657408",
+      "published_at": "2026-12-10T11:30:24.161360+00:00",
+      "status": "published",
+      "video_id": "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34"
     }
   },
   "system": {
@@ -411,6 +419,26 @@
       "scheduled_slot": "2026-11-23-slot-2",
       "status": "completed",
       "video_id": "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd"
+    },
+    "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "LakeGeneva.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-10T11:30:19.700201+00:00",
+      "last_error": null,
+      "post_id": "835612546528657408",
+      "published_at": "2026-12-10T11:30:24.161360+00:00",
+      "scheduled_at": "2026-12-06T16:30:00-05:00",
+      "scheduled_slot": "2026-12-06-slot-2",
+      "status": "completed",
+      "video_id": "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34"
     },
     "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1": {
       "attempts": 1,
