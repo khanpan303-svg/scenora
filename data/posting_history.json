@@ -338,6 +338,14 @@
       "published_at": "2026-12-09T04:16:31.224116+00:00",
       "status": "published",
       "video_id": "8cc4b24a9ebea10e349e781fe249f4bb1703e75c27a45afebf69d1fd323a6f37"
+    },
+    "2026-12-06-slot-1": {
+      "claimed_at": "2026-12-10T03:55:25.674822+00:00",
+      "filename": "LakeBrienz.mp4",
+      "post_id": "835583925494693888",
+      "published_at": "2026-12-10T03:55:29.024284+00:00",
+      "status": "published",
+      "video_id": "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3"
     }
   },
   "system": {
@@ -1103,6 +1111,26 @@
       "scheduled_slot": "2026-12-05-slot-1",
       "status": "completed",
       "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
+    },
+    "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "LakeBrienz.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-10T03:55:25.674822+00:00",
+      "last_error": null,
+      "post_id": "835583925494693888",
+      "published_at": "2026-12-10T03:55:29.024284+00:00",
+      "scheduled_at": "2026-12-06T09:30:00-05:00",
+      "scheduled_slot": "2026-12-06-slot-1",
+      "status": "completed",
+      "video_id": "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3"
     },
     "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048": {
       "attempts": 1,
