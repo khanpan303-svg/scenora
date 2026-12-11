@@ -354,6 +354,14 @@
       "published_at": "2026-12-10T11:30:24.161360+00:00",
       "status": "published",
       "video_id": "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34"
+    },
+    "2026-12-07-slot-1": {
+      "claimed_at": "2026-12-11T07:54:37.282683+00:00",
+      "filename": "LakeLucerne.mp4",
+      "post_id": "835689570283798528",
+      "published_at": "2026-12-11T07:54:39.738675+00:00",
+      "status": "published",
+      "video_id": "eebbfbeb9492a19d4e5bbd4b2e16a3cf9e4a0e36d62b80e34520970c57a1641d"
     }
   },
   "system": {
@@ -1179,6 +1187,26 @@
       "scheduled_slot": "2026-11-25-slot-1",
       "status": "completed",
       "video_id": "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048"
+    },
+    "eebbfbeb9492a19d4e5bbd4b2e16a3cf9e4a0e36d62b80e34520970c57a1641d": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "LakeLucerne.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-11T07:54:37.282683+00:00",
+      "last_error": null,
+      "post_id": "835689570283798528",
+      "published_at": "2026-12-11T07:54:39.738675+00:00",
+      "scheduled_at": "2026-12-07T11:30:00-05:00",
+      "scheduled_slot": "2026-12-07-slot-1",
+      "status": "completed",
+      "video_id": "eebbfbeb9492a19d4e5bbd4b2e16a3cf9e4a0e36d62b80e34520970c57a1641d"
     },
     "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e": {
       "attempts": 1,
