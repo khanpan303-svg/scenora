@@ -362,6 +362,14 @@
       "published_at": "2026-12-11T07:54:39.738675+00:00",
       "status": "published",
       "video_id": "eebbfbeb9492a19d4e5bbd4b2e16a3cf9e4a0e36d62b80e34520970c57a1641d"
+    },
+    "2026-12-07-slot-2": {
+      "claimed_at": "2026-12-11T10:35:00.115942+00:00",
+      "filename": "LakeMaggiore.mp4",
+      "post_id": "835699661638680576",
+      "published_at": "2026-12-11T10:35:03.578015+00:00",
+      "status": "published",
+      "video_id": "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64"
     }
   },
   "system": {
@@ -1227,6 +1235,26 @@
       "scheduled_slot": "2026-11-28-slot-1",
       "status": "completed",
       "video_id": "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e"
+    },
+    "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "LakeMaggiore.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-11T10:35:00.115942+00:00",
+      "last_error": null,
+      "post_id": "835699661638680576",
+      "published_at": "2026-12-11T10:35:03.578015+00:00",
+      "scheduled_at": "2026-12-07T19:30:00-05:00",
+      "scheduled_slot": "2026-12-07-slot-2",
+      "status": "completed",
+      "video_id": "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64"
     },
     "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1": {
       "attempts": 1,
