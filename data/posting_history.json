@@ -370,6 +370,14 @@
       "published_at": "2026-12-11T10:35:03.578015+00:00",
       "status": "published",
       "video_id": "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64"
+    },
+    "2026-12-08-slot-1": {
+      "claimed_at": "2026-12-12T06:42:31.998751+00:00",
+      "filename": "LakeNeuchatel.mp4",
+      "post_id": "835775633458118656",
+      "published_at": "2026-12-12T06:42:35.977341+00:00",
+      "status": "published",
+      "video_id": "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7"
     }
   },
   "system": {
@@ -735,6 +743,26 @@
       "scheduled_slot": "2026-11-29-slot-2",
       "status": "completed",
       "video_id": "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe"
+    },
+    "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "LakeNeuchatel.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-12T06:42:31.998751+00:00",
+      "last_error": null,
+      "post_id": "835775633458118656",
+      "published_at": "2026-12-12T06:42:35.977341+00:00",
+      "scheduled_at": "2026-12-08T09:00:00-05:00",
+      "scheduled_slot": "2026-12-08-slot-1",
+      "status": "completed",
+      "video_id": "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7"
     },
     "6231431d3e20378752991da302d6ee132f007786dc5714427cbf639de29ea56f": {
       "attempts": 1,
