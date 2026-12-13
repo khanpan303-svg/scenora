@@ -386,6 +386,14 @@
       "published_at": "2026-12-12T11:42:16.848582+00:00",
       "status": "published",
       "video_id": "ff913ac2bc5863d006e287c186d1e2cdbcfac0c7d3cd8c82dc2db831dfeda841"
+    },
+    "2026-12-09-slot-1": {
+      "claimed_at": "2026-12-13T05:49:28.167433+00:00",
+      "filename": "Lausanne.mp4",
+      "post_id": "835862891692507136",
+      "published_at": "2026-12-13T05:49:31.918647+00:00",
+      "status": "published",
+      "video_id": "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322"
     }
   },
   "system": {
@@ -431,6 +439,26 @@
       "scheduled_slot": "2026-12-01-slot-2",
       "status": "completed",
       "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
+    },
+    "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Lausanne.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-13T05:49:28.167433+00:00",
+      "last_error": null,
+      "post_id": "835862891692507136",
+      "published_at": "2026-12-13T05:49:31.918647+00:00",
+      "scheduled_at": "2026-12-09T08:00:00-05:00",
+      "scheduled_slot": "2026-12-09-slot-1",
+      "status": "completed",
+      "video_id": "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322"
     },
     "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd": {
       "attempts": 1,
