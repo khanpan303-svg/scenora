@@ -410,6 +410,14 @@
       "published_at": "2026-12-14T05:11:11.049728+00:00",
       "status": "published",
       "video_id": "649d39e0faba6a1a97d2570e936d5f1a86529f41b076213490541ac4a4909e2e"
+    },
+    "2026-12-10-slot-2": {
+      "claimed_at": "2026-12-14T09:35:44.698942+00:00",
+      "filename": "Locarno.mp4",
+      "post_id": "835967722971119616",
+      "published_at": "2026-12-14T09:35:46.779894+00:00",
+      "status": "published",
+      "video_id": "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42"
     }
   },
   "system": {
@@ -735,6 +743,26 @@
       "scheduled_slot": "2026-11-16-slot-1",
       "status": "completed",
       "video_id": "5269de8957b852d24286830ab66f51dcade840e8491e374d89fa2d938bed99af"
+    },
+    "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Locarno.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-14T09:35:44.698942+00:00",
+      "last_error": null,
+      "post_id": "835967722971119616",
+      "published_at": "2026-12-14T09:35:46.779894+00:00",
+      "scheduled_at": "2026-12-10T15:30:00-05:00",
+      "scheduled_slot": "2026-12-10-slot-2",
+      "status": "completed",
+      "video_id": "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42"
     },
     "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc": {
       "attempts": 1,
