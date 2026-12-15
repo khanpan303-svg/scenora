@@ -418,6 +418,14 @@
       "published_at": "2026-12-14T09:35:46.779894+00:00",
       "status": "published",
       "video_id": "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42"
+    },
+    "2026-12-11-slot-1": {
+      "claimed_at": "2026-12-15T12:57:52.222010+00:00",
+      "filename": "Lucerne.mp4",
+      "post_id": "836071037412278272",
+      "published_at": "2026-12-15T12:57:55.114277+00:00",
+      "status": "published",
+      "video_id": "a8a37aa7cc937ff52653a1a3366710dae41a0624bc17b5e8bfa9f3f2774f8111"
     }
   },
   "system": {
@@ -1143,6 +1151,26 @@
       "scheduled_slot": "2026-11-27-slot-1",
       "status": "completed",
       "video_id": "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a"
+    },
+    "a8a37aa7cc937ff52653a1a3366710dae41a0624bc17b5e8bfa9f3f2774f8111": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Lucerne.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-15T12:57:52.222010+00:00",
+      "last_error": null,
+      "post_id": "836071037412278272",
+      "published_at": "2026-12-15T12:57:55.114277+00:00",
+      "scheduled_at": "2026-12-11T08:30:00-05:00",
+      "scheduled_slot": "2026-12-11-slot-1",
+      "status": "completed",
+      "video_id": "a8a37aa7cc937ff52653a1a3366710dae41a0624bc17b5e8bfa9f3f2774f8111"
     },
     "a9e45e6bb9c871b38efab835f20607bbf93acb355e7c0d8c2abcbd669c81006a": {
       "attempts": 1,
