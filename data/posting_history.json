@@ -434,6 +434,14 @@
       "published_at": "2026-12-15T19:47:34.335909+00:00",
       "status": "published",
       "video_id": "2a110b6746d00fdb92fde4dadea9012e27ac5148a0198ebdf3e69a74f08c0985"
+    },
+    "2026-12-12-slot-1": {
+      "claimed_at": "2026-12-16T06:49:41.071581+00:00",
+      "filename": "Matterhorn.mp4",
+      "post_id": "836138470073401344",
+      "published_at": "2026-12-16T06:49:43.915739+00:00",
+      "status": "published",
+      "video_id": "105c6898d674b4a120fbbe365a9d617e2e40d578c1d08fc5c685ed98e3d66848"
     }
   },
   "system": {
@@ -479,6 +487,26 @@
       "scheduled_slot": "2026-12-01-slot-2",
       "status": "completed",
       "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
+    },
+    "105c6898d674b4a120fbbe365a9d617e2e40d578c1d08fc5c685ed98e3d66848": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Matterhorn.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-16T06:49:41.071581+00:00",
+      "last_error": null,
+      "post_id": "836138470073401344",
+      "published_at": "2026-12-16T06:49:43.915739+00:00",
+      "scheduled_at": "2026-12-12T10:00:00-05:00",
+      "scheduled_slot": "2026-12-12-slot-1",
+      "status": "completed",
+      "video_id": "105c6898d674b4a120fbbe365a9d617e2e40d578c1d08fc5c685ed98e3d66848"
     },
     "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322": {
       "attempts": 1,
