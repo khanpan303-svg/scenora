@@ -442,6 +442,14 @@
       "published_at": "2026-12-16T06:49:43.915739+00:00",
       "status": "published",
       "video_id": "105c6898d674b4a120fbbe365a9d617e2e40d578c1d08fc5c685ed98e3d66848"
+    },
+    "2026-12-12-slot-2": {
+      "claimed_at": "2026-12-16T08:58:40.690295+00:00",
+      "filename": "Montreux.mp4",
+      "post_id": "836146586060980224",
+      "published_at": "2026-12-16T08:58:43.921947+00:00",
+      "status": "published",
+      "video_id": "85c8ec88fd59f5952e925eae323c27f9cd2fa842a8a74b749a2eca045a94db19"
     }
   },
   "system": {
@@ -1047,6 +1055,26 @@
       "scheduled_slot": "2026-11-20-slot-1",
       "status": "completed",
       "video_id": "8093f6fc4e55bfe6f2ffbb792a69637403ab7ebff64a32ad82913b1f3014e37b"
+    },
+    "85c8ec88fd59f5952e925eae323c27f9cd2fa842a8a74b749a2eca045a94db19": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Montreux.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-16T08:58:40.690295+00:00",
+      "last_error": null,
+      "post_id": "836146586060980224",
+      "published_at": "2026-12-16T08:58:43.921947+00:00",
+      "scheduled_at": "2026-12-12T19:00:00-05:00",
+      "scheduled_slot": "2026-12-12-slot-2",
+      "status": "completed",
+      "video_id": "85c8ec88fd59f5952e925eae323c27f9cd2fa842a8a74b749a2eca045a94db19"
     },
     "87b694a83e3b209a1a7953cbdc0199cbdde35c6ea0760cf88234d7f98cd04673": {
       "attempts": 1,
