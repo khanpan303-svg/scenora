@@ -458,6 +458,14 @@
       "published_at": "2026-12-17T03:27:09.799065+00:00",
       "status": "published",
       "video_id": "b206bdd38f53c3fbe9a561737cc257f6be1c3d9d9c72dfbf7d1e4f085f741952"
+    },
+    "2026-12-13-slot-2": {
+      "claimed_at": "2026-12-17T20:16:33.685538+00:00",
+      "filename": "Neuchatel.mp4",
+      "post_id": "836279833847889920",
+      "published_at": "2026-12-17T20:16:38.912040+00:00",
+      "status": "published",
+      "video_id": "474b9b8d4926c9dbd4641efcf5b2d42d7edce5ceb2957685c0e5096d0a5a18e3"
     }
   },
   "system": {
@@ -743,6 +751,26 @@
       "scheduled_slot": "2026-11-26-slot-2",
       "status": "completed",
       "video_id": "439e6539ccda3667763cad4181d6603ee0230c72f6ca5dcc5a761140ef6a7cd2"
+    },
+    "474b9b8d4926c9dbd4641efcf5b2d42d7edce5ceb2957685c0e5096d0a5a18e3": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Neuchatel.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-17T20:16:33.685538+00:00",
+      "last_error": null,
+      "post_id": "836279833847889920",
+      "published_at": "2026-12-17T20:16:38.912040+00:00",
+      "scheduled_at": "2026-12-13T16:30:00-05:00",
+      "scheduled_slot": "2026-12-13-slot-2",
+      "status": "completed",
+      "video_id": "474b9b8d4926c9dbd4641efcf5b2d42d7edce5ceb2957685c0e5096d0a5a18e3"
     },
     "4afe8212d3bd21d6af652f55a21152b8da6cb0a423467a36351541d3d874b177": {
       "attempts": 1,
