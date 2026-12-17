@@ -450,6 +450,14 @@
       "published_at": "2026-12-16T08:58:43.921947+00:00",
       "status": "published",
       "video_id": "85c8ec88fd59f5952e925eae323c27f9cd2fa842a8a74b749a2eca045a94db19"
+    },
+    "2026-12-13-slot-1": {
+      "claimed_at": "2026-12-17T03:27:06.335192+00:00",
+      "filename": "Murren.mp4",
+      "post_id": "836216322517041152",
+      "published_at": "2026-12-17T03:27:09.799065+00:00",
+      "status": "published",
+      "video_id": "b206bdd38f53c3fbe9a561737cc257f6be1c3d9d9c72dfbf7d1e4f085f741952"
     }
   },
   "system": {
@@ -1295,6 +1303,26 @@
       "scheduled_slot": "2026-11-18-slot-1",
       "status": "completed",
       "video_id": "af8effa5fc3397f9bcfcb9f315d12682376fc4f352a0ab28cda71470364e5e93"
+    },
+    "b206bdd38f53c3fbe9a561737cc257f6be1c3d9d9c72dfbf7d1e4f085f741952": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Murren.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-17T03:27:06.335192+00:00",
+      "last_error": null,
+      "post_id": "836216322517041152",
+      "published_at": "2026-12-17T03:27:09.799065+00:00",
+      "scheduled_at": "2026-12-13T09:30:00-05:00",
+      "scheduled_slot": "2026-12-13-slot-1",
+      "status": "completed",
+      "video_id": "b206bdd38f53c3fbe9a561737cc257f6be1c3d9d9c72dfbf7d1e4f085f741952"
     },
     "bdf54f128819e4f5d1dc94d900a1cc4e5009f747b8e9c7f976f8645386077df0": {
       "attempts": 1,
