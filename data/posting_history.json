@@ -466,6 +466,14 @@
       "published_at": "2026-12-17T20:16:38.912040+00:00",
       "status": "published",
       "video_id": "474b9b8d4926c9dbd4641efcf5b2d42d7edce5ceb2957685c0e5096d0a5a18e3"
+    },
+    "2026-12-14-slot-1": {
+      "claimed_at": "2026-12-17T23:47:56.080265+00:00",
+      "filename": "Oberalp.mp4",
+      "post_id": "836293131448336384",
+      "published_at": "2026-12-17T23:48:00.483663+00:00",
+      "status": "published",
+      "video_id": "0a1459c7ba8b16c3d53d6667b69cba309396a46d3a8617cddfc681a01fe8ad49"
     }
   },
   "system": {
@@ -491,6 +499,26 @@
       "scheduled_slot": "2026-11-25-slot-2",
       "status": "completed",
       "video_id": "00e5cdf867b7710a16b0115c64653a024aa2dfe5df33d2cb69451141c9a61274"
+    },
+    "0a1459c7ba8b16c3d53d6667b69cba309396a46d3a8617cddfc681a01fe8ad49": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Oberalp.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-17T23:47:56.080265+00:00",
+      "last_error": null,
+      "post_id": "836293131448336384",
+      "published_at": "2026-12-17T23:48:00.483663+00:00",
+      "scheduled_at": "2026-12-14T11:30:00-05:00",
+      "scheduled_slot": "2026-12-14-slot-1",
+      "status": "completed",
+      "video_id": "0a1459c7ba8b16c3d53d6667b69cba309396a46d3a8617cddfc681a01fe8ad49"
     },
     "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948": {
       "attempts": 1,
