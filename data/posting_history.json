@@ -474,6 +474,14 @@
       "published_at": "2026-12-17T23:48:00.483663+00:00",
       "status": "published",
       "video_id": "0a1459c7ba8b16c3d53d6667b69cba309396a46d3a8617cddfc681a01fe8ad49"
+    },
+    "2026-12-14-slot-2": {
+      "claimed_at": "2026-12-18T18:18:59.799289+00:00",
+      "filename": "Oeschinen-DONE .mp4",
+      "post_id": "836363030764912640",
+      "published_at": "2026-12-18T18:19:01.689841+00:00",
+      "status": "published",
+      "video_id": "9403d03137b7805d01298ab36cc0765cce115e3e8bd8786d2546db0b4381700f"
     }
   },
   "system": {
@@ -1199,6 +1207,26 @@
       "scheduled_slot": "2026-12-02-slot-1",
       "status": "completed",
       "video_id": "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3"
+    },
+    "9403d03137b7805d01298ab36cc0765cce115e3e8bd8786d2546db0b4381700f": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Oeschinen-DONE .mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-18T18:18:59.799289+00:00",
+      "last_error": null,
+      "post_id": "836363030764912640",
+      "published_at": "2026-12-18T18:19:01.689841+00:00",
+      "scheduled_at": "2026-12-14T19:30:00-05:00",
+      "scheduled_slot": "2026-12-14-slot-2",
+      "status": "completed",
+      "video_id": "9403d03137b7805d01298ab36cc0765cce115e3e8bd8786d2546db0b4381700f"
     },
     "978a1e9b99994ef8ef98ca965b9d0a930a8a97debfc5dc1ed9efe8b0346cffd1": {
       "attempts": 1,
