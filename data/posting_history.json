@@ -482,6 +482,14 @@
       "published_at": "2026-12-18T18:19:01.689841+00:00",
       "status": "published",
       "video_id": "9403d03137b7805d01298ab36cc0765cce115e3e8bd8786d2546db0b4381700f"
+    },
+    "2026-12-15-slot-1": {
+      "claimed_at": "2026-12-19T01:00:02.992374+00:00",
+      "filename": "Pilatus.mp4",
+      "post_id": "836388264740061184",
+      "published_at": "2026-12-19T01:00:06.690119+00:00",
+      "status": "published",
+      "video_id": "713fbf03871d9c86b9a5874940a331fde6b7569323c60747a696a4a9192ba66e"
     }
   },
   "system": {
@@ -1087,6 +1095,26 @@
       "scheduled_slot": "2026-11-30-slot-1",
       "status": "completed",
       "video_id": "6b6bbf2971fc610f2794295281144bc49239db1e7c4906e7a1c1dfedbe7c4e22"
+    },
+    "713fbf03871d9c86b9a5874940a331fde6b7569323c60747a696a4a9192ba66e": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Pilatus.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-19T01:00:02.992374+00:00",
+      "last_error": null,
+      "post_id": "836388264740061184",
+      "published_at": "2026-12-19T01:00:06.690119+00:00",
+      "scheduled_at": "2026-12-15T09:00:00-05:00",
+      "scheduled_slot": "2026-12-15-slot-1",
+      "status": "completed",
+      "video_id": "713fbf03871d9c86b9a5874940a331fde6b7569323c60747a696a4a9192ba66e"
     },
     "7ca9566a9784c36a6790ea023525796d38c1298b3ff34dbb36c20bb9937896c2": {
       "attempts": 1,
