@@ -490,6 +490,14 @@
       "published_at": "2026-12-19T01:00:06.690119+00:00",
       "status": "published",
       "video_id": "713fbf03871d9c86b9a5874940a331fde6b7569323c60747a696a4a9192ba66e"
+    },
+    "2026-12-15-slot-2": {
+      "claimed_at": "2026-12-19T18:59:41.650000+00:00",
+      "filename": "Pontresina.mp4",
+      "post_id": "836456189232627712",
+      "published_at": "2026-12-19T18:59:44.506726+00:00",
+      "status": "published",
+      "video_id": "c9a58523a7932918b49eff34f688c2bd1e6ca60a3802968e308ac1a96305aad6"
     }
   },
   "system": {
@@ -1475,6 +1483,26 @@
       "scheduled_slot": "2026-11-22-slot-2",
       "status": "completed",
       "video_id": "bea2505887ff922b24a757eac27ac59c1be6b8e4ca17bb025d473f41eb4dac6a"
+    },
+    "c9a58523a7932918b49eff34f688c2bd1e6ca60a3802968e308ac1a96305aad6": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Pontresina.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-19T18:59:41.650000+00:00",
+      "last_error": null,
+      "post_id": "836456189232627712",
+      "published_at": "2026-12-19T18:59:44.506726+00:00",
+      "scheduled_at": "2026-12-15T14:30:00-05:00",
+      "scheduled_slot": "2026-12-15-slot-2",
+      "status": "completed",
+      "video_id": "c9a58523a7932918b49eff34f688c2bd1e6ca60a3802968e308ac1a96305aad6"
     },
     "cf25357fafd130216c1c20d451660bde1f22c378b8166d9c63208e3fcf42193a": {
       "attempts": 1,
