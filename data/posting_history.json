@@ -506,6 +506,14 @@
       "published_at": "2026-12-20T02:35:48.330261+00:00",
       "status": "published",
       "video_id": "8c991ff5ffa310a5e91222ee60fac029059111a464e21864ec8678584cf3d406"
+    },
+    "2026-12-16-slot-2": {
+      "claimed_at": "2026-12-21T23:12:47.776065+00:00",
+      "filename": "Reichenbach.mp4",
+      "post_id": "836653306181009408",
+      "published_at": "2026-12-21T23:12:49.892062+00:00",
+      "status": "published",
+      "video_id": "c2b704046ad4a8d0a549958854e12fecb499e69e16e891a812ddbbb617a62214"
     }
   },
   "system": {
@@ -1511,6 +1519,25 @@
       "scheduled_slot": "2026-11-22-slot-2",
       "status": "completed",
       "video_id": "bea2505887ff922b24a757eac27ac59c1be6b8e4ca17bb025d473f41eb4dac6a"
+    },
+    "c2b704046ad4a8d0a549958854e12fecb499e69e16e891a812ddbbb617a62214": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Reichenbach.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33
+      ],
+      "last_attempt_at": "2026-12-21T23:12:47.776065+00:00",
+      "last_error": null,
+      "post_id": "836653306181009408",
+      "published_at": "2026-12-21T23:12:49.892062+00:00",
+      "scheduled_at": "2026-12-16T18:30:00-05:00",
+      "scheduled_slot": "2026-12-16-slot-2",
+      "status": "completed",
+      "video_id": "c2b704046ad4a8d0a549958854e12fecb499e69e16e891a812ddbbb617a62214"
     },
     "c9a58523a7932918b49eff34f688c2bd1e6ca60a3802968e308ac1a96305aad6": {
       "attempts": 1,
