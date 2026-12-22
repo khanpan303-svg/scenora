@@ -514,6 +514,14 @@
       "published_at": "2026-12-21T23:12:49.892062+00:00",
       "status": "published",
       "video_id": "c2b704046ad4a8d0a549958854e12fecb499e69e16e891a812ddbbb617a62214"
+    },
+    "2026-12-17-slot-1": {
+      "claimed_at": "2026-12-22T06:57:26.093847+00:00",
+      "filename": "RhineFalls.mp4",
+      "post_id": "836682542193180672",
+      "published_at": "2026-12-22T06:57:31.565873+00:00",
+      "status": "published",
+      "video_id": "2e9f701a05f994261c126f5825f8abf9b57fa5e938e2cc7ac17c19a4ab2a88e9"
     }
   },
   "system": {
@@ -719,6 +727,26 @@
       "scheduled_slot": "2026-12-11-slot-2",
       "status": "completed",
       "video_id": "2a110b6746d00fdb92fde4dadea9012e27ac5148a0198ebdf3e69a74f08c0985"
+    },
+    "2e9f701a05f994261c126f5825f8abf9b57fa5e938e2cc7ac17c19a4ab2a88e9": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "RhineFalls.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-22T06:57:26.093847+00:00",
+      "last_error": null,
+      "post_id": "836682542193180672",
+      "published_at": "2026-12-22T06:57:31.565873+00:00",
+      "scheduled_at": "2026-12-17T11:00:00-05:00",
+      "scheduled_slot": "2026-12-17-slot-1",
+      "status": "completed",
+      "video_id": "2e9f701a05f994261c126f5825f8abf9b57fa5e938e2cc7ac17c19a4ab2a88e9"
     },
     "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6": {
       "attempts": 1,
