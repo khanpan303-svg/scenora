@@ -522,6 +522,14 @@
       "published_at": "2026-12-22T06:57:31.565873+00:00",
       "status": "published",
       "video_id": "2e9f701a05f994261c126f5825f8abf9b57fa5e938e2cc7ac17c19a4ab2a88e9"
+    },
+    "2026-12-17-slot-2": {
+      "claimed_at": "2026-12-22T20:04:59.382045+00:00",
+      "filename": "Rigi.mp4",
+      "post_id": "836732089926811648",
+      "published_at": "2026-12-22T20:05:04.410075+00:00",
+      "status": "published",
+      "video_id": "1a65819b7df196229a1c8d8e669d7d51402fa7dc3fa893326a19da3e670e8665"
     }
   },
   "system": {
@@ -667,6 +675,26 @@
       "scheduled_slot": "2026-12-06-slot-2",
       "status": "completed",
       "video_id": "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34"
+    },
+    "1a65819b7df196229a1c8d8e669d7d51402fa7dc3fa893326a19da3e670e8665": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Rigi.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-22T20:04:59.382045+00:00",
+      "last_error": null,
+      "post_id": "836732089926811648",
+      "published_at": "2026-12-22T20:05:04.410075+00:00",
+      "scheduled_at": "2026-12-17T15:30:00-05:00",
+      "scheduled_slot": "2026-12-17-slot-2",
+      "status": "completed",
+      "video_id": "1a65819b7df196229a1c8d8e669d7d51402fa7dc3fa893326a19da3e670e8665"
     },
     "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1": {
       "attempts": 1,
