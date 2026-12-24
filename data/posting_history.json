@@ -546,6 +546,14 @@
       "published_at": "2026-12-24T03:37:40.162104+00:00",
       "status": "published",
       "video_id": "890a3c01adc5d2c960b19e1927cb2d1a846376e591a6baae7c481806e0122dd9"
+    },
+    "2026-12-19-slot-1": {
+      "claimed_at": "2026-12-24T20:59:47.775314+00:00",
+      "filename": "Schaffhausen.mp4",
+      "post_id": "836916730430357504",
+      "published_at": "2026-12-24T20:59:50.825882+00:00",
+      "status": "published",
+      "video_id": "b60318956a59b006e60c0b4e1acf32a770d9ef32a922ace12df07c94c3279dad"
     }
   },
   "system": {
@@ -1591,6 +1599,26 @@
       "scheduled_slot": "2026-12-13-slot-1",
       "status": "completed",
       "video_id": "b206bdd38f53c3fbe9a561737cc257f6be1c3d9d9c72dfbf7d1e4f085f741952"
+    },
+    "b60318956a59b006e60c0b4e1acf32a770d9ef32a922ace12df07c94c3279dad": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Schaffhausen.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-24T20:59:47.775314+00:00",
+      "last_error": null,
+      "post_id": "836916730430357504",
+      "published_at": "2026-12-24T20:59:50.825882+00:00",
+      "scheduled_at": "2026-12-19T10:00:00-05:00",
+      "scheduled_slot": "2026-12-19-slot-1",
+      "status": "completed",
+      "video_id": "b60318956a59b006e60c0b4e1acf32a770d9ef32a922ace12df07c94c3279dad"
     },
     "bdf54f128819e4f5d1dc94d900a1cc4e5009f747b8e9c7f976f8645386077df0": {
       "attempts": 1,
