@@ -554,6 +554,14 @@
       "published_at": "2026-12-24T20:59:50.825882+00:00",
       "status": "published",
       "video_id": "b60318956a59b006e60c0b4e1acf32a770d9ef32a922ace12df07c94c3279dad"
+    },
+    "2026-12-19-slot-2": {
+      "claimed_at": "2026-12-25T00:37:22.701339+00:00",
+      "filename": "Schilthorn.mp4",
+      "post_id": "836930420880916481",
+      "published_at": "2026-12-25T00:37:27.092683+00:00",
+      "status": "published",
+      "video_id": "f3496b5bdf088abbd64b1b6420e41ddc6bb3f0006bdf9e961bb6a527f1d74510"
     }
   },
   "system": {
@@ -1858,6 +1866,26 @@
       "scheduled_slot": "2026-11-28-slot-1",
       "status": "completed",
       "video_id": "ef8242eaeae5c691f7024252f8b99906081d8c73fd4291dd687c5e69e277d80e"
+    },
+    "f3496b5bdf088abbd64b1b6420e41ddc6bb3f0006bdf9e961bb6a527f1d74510": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Schilthorn.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-25T00:37:22.701339+00:00",
+      "last_error": null,
+      "post_id": "836930420880916481",
+      "published_at": "2026-12-25T00:37:27.092683+00:00",
+      "scheduled_at": "2026-12-19T19:00:00-05:00",
+      "scheduled_slot": "2026-12-19-slot-2",
+      "status": "completed",
+      "video_id": "f3496b5bdf088abbd64b1b6420e41ddc6bb3f0006bdf9e961bb6a527f1d74510"
     },
     "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64": {
       "attempts": 1,
