@@ -570,6 +570,14 @@
       "published_at": "2026-12-25T19:25:37.887772+00:00",
       "status": "published",
       "video_id": "55d33a19e4d73a5500a28a3c198e30c2d6f90b4c32172100231fe583c26b69ac"
+    },
+    "2026-12-20-slot-2": {
+      "claimed_at": "2026-12-26T19:16:09.770285+00:00",
+      "filename": "Solothurn.mp4",
+      "post_id": "837091405547601920",
+      "published_at": "2026-12-26T19:16:14.021841+00:00",
+      "status": "published",
+      "video_id": "dd3073057219d2a852c7091f1163bda7e2066d0c0cbec99277477e0bb746b155"
     }
   },
   "system": {
@@ -1794,6 +1802,26 @@
       "scheduled_slot": "2026-12-02-slot-2",
       "status": "completed",
       "video_id": "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968"
+    },
+    "dd3073057219d2a852c7091f1163bda7e2066d0c0cbec99277477e0bb746b155": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Solothurn.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-26T19:16:09.770285+00:00",
+      "last_error": null,
+      "post_id": "837091405547601920",
+      "published_at": "2026-12-26T19:16:14.021841+00:00",
+      "scheduled_at": "2026-12-20T16:30:00-05:00",
+      "scheduled_slot": "2026-12-20-slot-2",
+      "status": "completed",
+      "video_id": "dd3073057219d2a852c7091f1163bda7e2066d0c0cbec99277477e0bb746b155"
     },
     "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3": {
       "attempts": 1,
