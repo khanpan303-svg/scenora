@@ -578,6 +578,14 @@
       "published_at": "2026-12-26T19:16:14.021841+00:00",
       "status": "published",
       "video_id": "dd3073057219d2a852c7091f1163bda7e2066d0c0cbec99277477e0bb746b155"
+    },
+    "2026-12-21-slot-1": {
+      "claimed_at": "2026-12-27T03:04:21.604486+00:00",
+      "filename": "Spiez.mp4",
+      "post_id": "837120859324973056",
+      "published_at": "2026-12-27T03:04:23.332505+00:00",
+      "status": "published",
+      "video_id": "a7047a8c2b80a4afa3ea21533d077d97c67b32357da024e1abb38085f541628b"
     }
   },
   "system": {
@@ -1543,6 +1551,26 @@
       "scheduled_slot": "2026-12-03-slot-2",
       "status": "completed",
       "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
+    },
+    "a7047a8c2b80a4afa3ea21533d077d97c67b32357da024e1abb38085f541628b": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Spiez.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-27T03:04:21.604486+00:00",
+      "last_error": null,
+      "post_id": "837120859324973056",
+      "published_at": "2026-12-27T03:04:23.332505+00:00",
+      "scheduled_at": "2026-12-21T11:30:00-05:00",
+      "scheduled_slot": "2026-12-21-slot-1",
+      "status": "completed",
+      "video_id": "a7047a8c2b80a4afa3ea21533d077d97c67b32357da024e1abb38085f541628b"
     },
     "a749cc2fc7e816d8685e6480fbf414b0e390fc57ad5950d8c6391b5e3bbbbd3a": {
       "attempts": 1,
