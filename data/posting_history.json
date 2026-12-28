@@ -594,6 +594,14 @@
       "published_at": "2026-12-27T18:59:29.292283+00:00",
       "status": "published",
       "video_id": "a271169db4cc77746a2e8acbe9b8cfddf6af3b3ba6380711627c4cb1543b82a7"
+    },
+    "2026-12-22-slot-1": {
+      "claimed_at": "2026-12-28T01:26:03.972471+00:00",
+      "filename": "Stein.mp4",
+      "post_id": "837205273878921216",
+      "published_at": "2026-12-28T01:26:07.297222+00:00",
+      "status": "published",
+      "video_id": "a02662a808350630be76997527112c4216252394c6bc03e75ee22b2649f10069"
     }
   },
   "system": {
@@ -1519,6 +1527,26 @@
       "scheduled_slot": "2026-11-21-slot-2",
       "status": "completed",
       "video_id": "9f57895bcf2049f83c1f0adc7e0cbcd8f269ba96a84cd67179443a9dd890e753"
+    },
+    "a02662a808350630be76997527112c4216252394c6bc03e75ee22b2649f10069": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Stein.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-28T01:26:03.972471+00:00",
+      "last_error": null,
+      "post_id": "837205273878921216",
+      "published_at": "2026-12-28T01:26:07.297222+00:00",
+      "scheduled_at": "2026-12-22T09:00:00-05:00",
+      "scheduled_slot": "2026-12-22-slot-1",
+      "status": "completed",
+      "video_id": "a02662a808350630be76997527112c4216252394c6bc03e75ee22b2649f10069"
     },
     "a271169db4cc77746a2e8acbe9b8cfddf6af3b3ba6380711627c4cb1543b82a7": {
       "attempts": 1,
