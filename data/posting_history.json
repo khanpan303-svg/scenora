@@ -610,6 +610,14 @@
       "published_at": "2026-12-29T00:45:58.131839+00:00",
       "status": "published",
       "video_id": "79b51f8edf817e88aa3f5aa03e2d44d9acc4af6e6c35f817a82292634adccdf8"
+    },
+    "2026-12-23-slot-1": {
+      "claimed_at": "2026-12-29T07:35:09.887696+00:00",
+      "filename": "Stoos.mp4",
+      "post_id": "837319091749634048",
+      "published_at": "2026-12-29T07:35:12.474953+00:00",
+      "status": "published",
+      "video_id": "32ff6f9522e4ee8b99d25c68abf8ca45583e5247851ab072dfa983483fba5c41"
     }
   },
   "system": {
@@ -875,6 +883,26 @@
       "scheduled_slot": "2026-11-27-slot-2",
       "status": "completed",
       "video_id": "3084d36ae9bcbeb16ad6c264cead1daf685ba16c5a99be09107f6b50a76473c6"
+    },
+    "32ff6f9522e4ee8b99d25c68abf8ca45583e5247851ab072dfa983483fba5c41": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "Stoos.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-29T07:35:09.887696+00:00",
+      "last_error": null,
+      "post_id": "837319091749634048",
+      "published_at": "2026-12-29T07:35:12.474953+00:00",
+      "scheduled_at": "2026-12-23T08:00:00-05:00",
+      "scheduled_slot": "2026-12-23-slot-1",
+      "status": "completed",
+      "video_id": "32ff6f9522e4ee8b99d25c68abf8ca45583e5247851ab072dfa983483fba5c41"
     },
     "3773502044d972dffbd2194ce7df9c1e761d71da12c504463ab8590d0e21b346": {
       "attempts": 1,
