@@ -602,6 +602,14 @@
       "published_at": "2026-12-28T01:26:07.297222+00:00",
       "status": "published",
       "video_id": "a02662a808350630be76997527112c4216252394c6bc03e75ee22b2649f10069"
+    },
+    "2026-12-22-slot-2": {
+      "claimed_at": "2026-12-29T00:45:55.687279+00:00",
+      "filename": "StMoritz.mp4",
+      "post_id": "837293344596033536",
+      "published_at": "2026-12-29T00:45:58.131839+00:00",
+      "status": "published",
+      "video_id": "79b51f8edf817e88aa3f5aa03e2d44d9acc4af6e6c35f817a82292634adccdf8"
     }
   },
   "system": {
@@ -1287,6 +1295,26 @@
       "scheduled_slot": "2026-12-15-slot-1",
       "status": "completed",
       "video_id": "713fbf03871d9c86b9a5874940a331fde6b7569323c60747a696a4a9192ba66e"
+    },
+    "79b51f8edf817e88aa3f5aa03e2d44d9acc4af6e6c35f817a82292634adccdf8": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "filename": "StMoritz.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-29T00:45:55.687279+00:00",
+      "last_error": null,
+      "post_id": "837293344596033536",
+      "published_at": "2026-12-29T00:45:58.131839+00:00",
+      "scheduled_at": "2026-12-22T14:30:00-05:00",
+      "scheduled_slot": "2026-12-22-slot-2",
+      "status": "completed",
+      "video_id": "79b51f8edf817e88aa3f5aa03e2d44d9acc4af6e6c35f817a82292634adccdf8"
     },
     "7a3c796642b90f6c47616064e87c1c4bced2b0bcd3ebb5c2a9e30810a49d0773": {
       "attempts": 1,
