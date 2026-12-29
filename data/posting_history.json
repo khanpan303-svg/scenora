@@ -618,6 +618,14 @@
       "published_at": "2026-12-29T07:35:12.474953+00:00",
       "status": "published",
       "video_id": "32ff6f9522e4ee8b99d25c68abf8ca45583e5247851ab072dfa983483fba5c41"
+    },
+    "2026-12-23-slot-2": {
+      "claimed_at": "2026-12-29T21:09:05.693298+00:00",
+      "filename": "Susten.mp4",
+      "post_id": "837370308469178368",
+      "published_at": "2026-12-29T21:09:16.575728+00:00",
+      "status": "published",
+      "video_id": "82aaebed82c348407459efb665ccea58d9ad6bd2fe7a7336c1b9e19668f3f276"
     }
   },
   "system": {
@@ -1403,6 +1411,26 @@
       "scheduled_slot": "2026-11-20-slot-1",
       "status": "completed",
       "video_id": "8093f6fc4e55bfe6f2ffbb792a69637403ab7ebff64a32ad82913b1f3014e37b"
+    },
+    "82aaebed82c348407459efb665ccea58d9ad6bd2fe7a7336c1b9e19668f3f276": {
+      "attempts": 1,
+      "caption": "A slow pan across a breathtaking Alpine valley where low-hanging clouds kiss the vibrant green hills and towering cliffs cradle a delicate waterfall in the distance. #nature #landscape #mountains #alps #travel",
+      "caption_generation_succeeded": true,
+      "filename": "Susten.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-29T21:09:05.693298+00:00",
+      "last_error": null,
+      "post_id": "837370308469178368",
+      "published_at": "2026-12-29T21:09:16.575728+00:00",
+      "scheduled_at": "2026-12-23T18:30:00-05:00",
+      "scheduled_slot": "2026-12-23-slot-2",
+      "status": "completed",
+      "video_id": "82aaebed82c348407459efb665ccea58d9ad6bd2fe7a7336c1b9e19668f3f276"
     },
     "85c8ec88fd59f5952e925eae323c27f9cd2fa842a8a74b749a2eca045a94db19": {
       "attempts": 1,
