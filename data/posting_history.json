@@ -634,6 +634,14 @@
       "published_at": "2026-12-30T00:56:15.288465+00:00",
       "status": "published",
       "video_id": "cca6556f8392d8d33a58dc1c48947824885f5666980c28fecd74fd29ecdba6ae"
+    },
+    "2026-12-24-slot-2": {
+      "claimed_at": "2026-12-30T20:02:05.293050+00:00",
+      "filename": "Ticino.mp4",
+      "post_id": "837456688498016256",
+      "published_at": "2026-12-30T20:02:15.503791+00:00",
+      "status": "published",
+      "video_id": "d0cd8a82102f0f3db93e1ee6bc5e2e29ca0c5e85a7d436706a4bae148a6f724b"
     }
   },
   "system": {
@@ -1977,6 +1985,26 @@
       "scheduled_slot": "2026-11-16-slot-2",
       "status": "completed",
       "video_id": "cf8dc532f6b0f79c5636427ff0a23d6f87c2c62ed4aeaeee0a370cd9ea374d19"
+    },
+    "d0cd8a82102f0f3db93e1ee6bc5e2e29ca0c5e85a7d436706a4bae148a6f724b": {
+      "attempts": 1,
+      "caption": "Lost somewhere in the misty green hills where the clouds drift right over the pasture and the only sound is the quiet damp wind brushing against the wooden fence. There is something endlessly comforting about a rainy afternoon walk down this winding mountain path. #nature #landscape #foggy #mountains #countryside",
+      "caption_generation_succeeded": true,
+      "filename": "Ticino.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-30T20:02:05.293050+00:00",
+      "last_error": null,
+      "post_id": "837456688498016256",
+      "published_at": "2026-12-30T20:02:15.503791+00:00",
+      "scheduled_at": "2026-12-24T15:30:00-05:00",
+      "scheduled_slot": "2026-12-24-slot-2",
+      "status": "completed",
+      "video_id": "d0cd8a82102f0f3db93e1ee6bc5e2e29ca0c5e85a7d436706a4bae148a6f724b"
     },
     "d2c35831a07f46ef7958adda1cff6fe055bdc011d05ab17e154bf3431c1da968": {
       "attempts": 1,
