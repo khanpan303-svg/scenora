@@ -626,6 +626,14 @@
       "published_at": "2026-12-29T21:09:16.575728+00:00",
       "status": "published",
       "video_id": "82aaebed82c348407459efb665ccea58d9ad6bd2fe7a7336c1b9e19668f3f276"
+    },
+    "2026-12-24-slot-1": {
+      "claimed_at": "2026-12-30T00:56:11.511455+00:00",
+      "filename": "Thun.mp4",
+      "post_id": "837384588745736192",
+      "published_at": "2026-12-30T00:56:15.288465+00:00",
+      "status": "published",
+      "video_id": "cca6556f8392d8d33a58dc1c48947824885f5666980c28fecd74fd29ecdba6ae"
     }
   },
   "system": {
@@ -1910,6 +1918,25 @@
       "scheduled_slot": "2026-12-15-slot-2",
       "status": "completed",
       "video_id": "c9a58523a7932918b49eff34f688c2bd1e6ca60a3802968e308ac1a96305aad6"
+    },
+    "cca6556f8392d8d33a58dc1c48947824885f5666980c28fecd74fd29ecdba6ae": {
+      "attempts": 1,
+      "caption": "A crystal-clear stream cuts through lush green meadows under towering mountain peaks and pine forests. Sometimes you just need to stop, listen to the water, and breathe it all in. #nature #mountains #stream #landscape #peaceful",
+      "caption_generation_succeeded": true,
+      "filename": "Thun.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33
+      ],
+      "last_attempt_at": "2026-12-30T00:56:11.511455+00:00",
+      "last_error": null,
+      "post_id": "837384588745736192",
+      "published_at": "2026-12-30T00:56:15.288465+00:00",
+      "scheduled_at": "2026-12-24T11:00:00-05:00",
+      "scheduled_slot": "2026-12-24-slot-1",
+      "status": "completed",
+      "video_id": "cca6556f8392d8d33a58dc1c48947824885f5666980c28fecd74fd29ecdba6ae"
     },
     "cf25357fafd130216c1c20d451660bde1f22c378b8166d9c63208e3fcf42193a": {
       "attempts": 1,
