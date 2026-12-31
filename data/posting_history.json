@@ -642,6 +642,14 @@
       "published_at": "2026-12-30T20:02:15.503791+00:00",
       "status": "published",
       "video_id": "d0cd8a82102f0f3db93e1ee6bc5e2e29ca0c5e85a7d436706a4bae148a6f724b"
+    },
+    "2026-12-25-slot-1": {
+      "claimed_at": "2026-12-31T03:49:21.168884+00:00",
+      "filename": "Titlis.mp4",
+      "post_id": "837486087917158400",
+      "published_at": "2026-12-31T03:49:32.537592+00:00",
+      "status": "published",
+      "video_id": "61614d6195002e9ba146236156aefbfecb2a8d739d6c5ba82a84a6659b799a70"
     }
   },
   "system": {
@@ -1227,6 +1235,26 @@
       "scheduled_slot": "2026-12-08-slot-1",
       "status": "completed",
       "video_id": "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7"
+    },
+    "61614d6195002e9ba146236156aefbfecb2a8d739d6c5ba82a84a6659b799a70": {
+      "attempts": 1,
+      "caption": "Imagine waking up to this view every single day. A curious little lamb checks out the camera while snow-capped mountains frame a breathtaking blue lake down in the valley. #nature #mountains #switzerland #spring #animals",
+      "caption_generation_succeeded": true,
+      "filename": "Titlis.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-31T03:49:21.168884+00:00",
+      "last_error": null,
+      "post_id": "837486087917158400",
+      "published_at": "2026-12-31T03:49:32.537592+00:00",
+      "scheduled_at": "2026-12-25T08:30:00-05:00",
+      "scheduled_slot": "2026-12-25-slot-1",
+      "status": "completed",
+      "video_id": "61614d6195002e9ba146236156aefbfecb2a8d739d6c5ba82a84a6659b799a70"
     },
     "6231431d3e20378752991da302d6ee132f007786dc5714427cbf639de29ea56f": {
       "attempts": 1,
