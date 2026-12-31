@@ -650,6 +650,14 @@
       "published_at": "2026-12-31T03:49:32.537592+00:00",
       "status": "published",
       "video_id": "61614d6195002e9ba146236156aefbfecb2a8d739d6c5ba82a84a6659b799a70"
+    },
+    "2026-12-25-slot-2": {
+      "claimed_at": "2026-12-31T21:42:21.611434+00:00",
+      "filename": "Trummelbach.mp4",
+      "post_id": "837553589576761344",
+      "published_at": "2026-12-31T21:42:27.098379+00:00",
+      "status": "published",
+      "video_id": "ad9474dd5fe2fa4b6d828a1cab47c0aabbeaa23ba5d4471866ab1c03fd64459b"
     }
   },
   "system": {
@@ -1815,6 +1823,25 @@
       "scheduled_slot": "2026-11-22-slot-1",
       "status": "completed",
       "video_id": "a9e45e6bb9c871b38efab835f20607bbf93acb355e7c0d8c2abcbd669c81006a"
+    },
+    "ad9474dd5fe2fa4b6d828a1cab47c0aabbeaa23ba5d4471866ab1c03fd64459b": {
+      "attempts": 1,
+      "caption": "Waking up to this quiet morning view in the Swiss Alps, framed by red geraniums and autumn colors on the mountainside. #switzerland #autumn #alps #travel #nature",
+      "caption_generation_succeeded": true,
+      "filename": "Trummelbach.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33
+      ],
+      "last_attempt_at": "2026-12-31T21:42:21.611434+00:00",
+      "last_error": null,
+      "post_id": "837553589576761344",
+      "published_at": "2026-12-31T21:42:27.098379+00:00",
+      "scheduled_at": "2026-12-25T17:00:00-05:00",
+      "scheduled_slot": "2026-12-25-slot-2",
+      "status": "completed",
+      "video_id": "ad9474dd5fe2fa4b6d828a1cab47c0aabbeaa23ba5d4471866ab1c03fd64459b"
     },
     "af8effa5fc3397f9bcfcb9f315d12682376fc4f352a0ab28cda71470364e5e93": {
       "attempts": 1,
