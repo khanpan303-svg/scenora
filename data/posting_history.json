@@ -658,6 +658,14 @@
       "published_at": "2026-12-31T21:42:27.098379+00:00",
       "status": "published",
       "video_id": "ad9474dd5fe2fa4b6d828a1cab47c0aabbeaa23ba5d4471866ab1c03fd64459b"
+    },
+    "2026-12-26-slot-1": {
+      "claimed_at": "2027-01-01T20:58:50.113133+00:00",
+      "filename": "Vals.mp4",
+      "post_id": "837641447659503616",
+      "published_at": "2027-01-01T20:58:55.032701+00:00",
+      "status": "published",
+      "video_id": "5c0c76e8969c3659222e24b9c5d59468bcd23fb266011261d5f605b0c29def1f"
     }
   },
   "system": {
@@ -1223,6 +1231,26 @@
       "scheduled_slot": "2026-11-29-slot-2",
       "status": "completed",
       "video_id": "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe"
+    },
+    "5c0c76e8969c3659222e24b9c5d59468bcd23fb266011261d5f605b0c29def1f": {
+      "attempts": 1,
+      "caption": "Taking a quiet stroll past winding country roads, traditional wooden cabins, and towering waterfalls that seem to touch the sky. #nature #travel #waterfall #countryside #mountains",
+      "caption_generation_succeeded": true,
+      "filename": "Vals.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2027-01-01T20:58:50.113133+00:00",
+      "last_error": null,
+      "post_id": "837641447659503616",
+      "published_at": "2027-01-01T20:58:55.032701+00:00",
+      "scheduled_at": "2026-12-26T10:00:00-05:00",
+      "scheduled_slot": "2026-12-26-slot-1",
+      "status": "completed",
+      "video_id": "5c0c76e8969c3659222e24b9c5d59468bcd23fb266011261d5f605b0c29def1f"
     },
     "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7": {
       "attempts": 1,
