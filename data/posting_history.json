@@ -666,6 +666,14 @@
       "published_at": "2027-01-01T20:58:55.032701+00:00",
       "status": "published",
       "video_id": "5c0c76e8969c3659222e24b9c5d59468bcd23fb266011261d5f605b0c29def1f"
+    },
+    "2026-12-26-slot-2": {
+      "claimed_at": "2027-01-02T02:24:47.894851+00:00",
+      "filename": "Verbier.mp4",
+      "post_id": "837661955533815808",
+      "published_at": "2027-01-02T02:24:52.889157+00:00",
+      "status": "published",
+      "video_id": "adb41eedba892a7ca9822e927ff698e9217f9f9b7a7534a274b7efcd16e8001a"
     }
   },
   "system": {
@@ -1870,6 +1878,26 @@
       "scheduled_slot": "2026-12-25-slot-2",
       "status": "completed",
       "video_id": "ad9474dd5fe2fa4b6d828a1cab47c0aabbeaa23ba5d4471866ab1c03fd64459b"
+    },
+    "adb41eedba892a7ca9822e927ff698e9217f9f9b7a7534a274b7efcd16e8001a": {
+      "attempts": 1,
+      "caption": "A peaceful stroll beneath the leafy canopy, looking out over impossibly turquoise waters and distant mountains. There is something timeless about afternoons like this. #nature #landscape #travel #scenery #peaceful",
+      "caption_generation_succeeded": true,
+      "filename": "Verbier.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2027-01-02T02:24:47.894851+00:00",
+      "last_error": null,
+      "post_id": "837661955533815808",
+      "published_at": "2027-01-02T02:24:52.889157+00:00",
+      "scheduled_at": "2026-12-26T19:00:00-05:00",
+      "scheduled_slot": "2026-12-26-slot-2",
+      "status": "completed",
+      "video_id": "adb41eedba892a7ca9822e927ff698e9217f9f9b7a7534a274b7efcd16e8001a"
     },
     "af8effa5fc3397f9bcfcb9f315d12682376fc4f352a0ab28cda71470364e5e93": {
       "attempts": 1,
